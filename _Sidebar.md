@@ -8,7 +8,7 @@
 
 [Simulator](https://github.com/moxaj/agent_game/wiki/Simulator)
 
-[Visualizer]((https://github.com/moxaj/agent_game/wiki/Visualizer)
+[Visualizer](https://github.com/moxaj/agent_game/wiki/Visualizer)
 
 [Runner](https://github.com/moxaj/agent_game/wiki/Runner)
 
